@@ -1,3 +1,7 @@
-Welcome to the GoodReads wiki!
+Welcome to the TipTopTomes wiki!
 
-The name will be changing, don't you worry about a thing!
++ [Component Hierarchy with Wireframes](/Component-Hierarchy-with-Wireframes)
++ [Database Schema](/Database-Schema)
++ [MVP List](/MVP_List)
++ [Routes](/Routes)
++ [Sample State](/Sample-State)
