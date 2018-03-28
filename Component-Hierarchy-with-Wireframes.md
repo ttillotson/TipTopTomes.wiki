@@ -77,4 +77,5 @@
 
 ---
 ## Footer 
-  + `FooterNavContainer` & `FooterNavItems`
+  + Components:
+    + `FooterNavContainer` & `FooterNavItems`
