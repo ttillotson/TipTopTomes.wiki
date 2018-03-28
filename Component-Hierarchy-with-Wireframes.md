@@ -74,3 +74,7 @@
 
      + `ReviewIndexContainer` & `ReviewIndexItems`
        + State: `book`
+
+---
+## Footer 
+  + `FooterNavContainer` & `FooterNavItems`
