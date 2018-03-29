@@ -12,6 +12,8 @@
   + Components: 
     + `SessionButtonsContainer` & `SessionButtons`
       + State: `session`
+    + `SiteLinksIndex` & `SiteLinkButtons`
+      + State `none`
 
 ---
 ## Main 
@@ -37,6 +39,7 @@
   ### `Profile`/`Bookshelves`
    + Components:
      + `ReviewedBooksIndexContainer` & `ReviewedBooksIndex`
+     + ReviewListNav: books per page selector, sort, ASC/DESC view, next page
        + State: `user`, `book`
 
      + `Page Header`
@@ -49,31 +52,33 @@
        + 2 ads with heading and small footer; SponsoredBooks
 
      + Footer
-       + ReviewListNav: books per page selector, sort, ASC/DESC view, next page
-
+ 
    ### `Books`
    + Components: 
-     + `BookContainer` & `BookItem`
+     + `BookContainer`
        + State: `book`
+       + Components: 
+         + `BookItem`
+           + State: `book`
+         + `ReviewIndex` & `ReviewIndexItems`
+           + State: `book`
+         
+     + SideBar: Organization for different Containers
+       + `User Container`
+         + State: `user`
+         + Contains: My Activity and Friend Reviews
 
-     + `User Container`
-       + State: `user`
-       + Contains: My Activity and Friend Reviews
+       + `Recommended Books`
+         + State: `book`
 
-     + `Recommended Books`
-       + State: `book`
+       + `AdvertisementContainer` & `AdvertisementItems`
+         + State: `none`
+         + Box size on right sidebar: 300 * 250px
+         + 2 ads with heading and small footer; SponsoredBooks
 
-     + `AdvertisementContainer` & `AdvertisementItems`
-       + State: `none`
-       + Box size on right sidebar: 300 * 250px
-       + 2 ads with heading and small footer; SponsoredBooks
-
-     + `BookTriviaContainer`
-       + State: `book`
-       + Contains: Book quotes, single quiz question; probably break into separate items
-
-     + `ReviewIndexContainer` & `ReviewIndexItems`
-       + State: `book`
+       + `BookTriviaContainer`
+         + State: `book`
+         + Contains: Book quotes, single quiz question; probably break into separate items
 
 ---
 ## Footer 
