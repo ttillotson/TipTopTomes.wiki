@@ -1,5 +1,5 @@
 ## Database Schema
-## user
+## `user`
   | Column Name      | Data Type | Details                   |
   | ----------------:|:---------:| -------------------------:|
   | `id`               | integer   | not null, primary key     |
@@ -12,7 +12,7 @@
   | `updated_at`       | string    | not null                  |
 
 
-## book
+## `book`
   | Column Name      | Data Type | Details                   |
   | ----------------:|:---------:| -------------------------:|
   | `id`               | integer   | not null, primary key     |
@@ -26,7 +26,7 @@
   | `updated_at`       | string    | not null                  |
   + unique index of [`author`, `title`]
 
-## bookshelf
+## `bookshelf`
   | Column Name      | Data Type | Details                   |
   | ----------------:|:---------:| -------------------------:|
   | `id`               | integer   | not null, primary key     |
@@ -35,7 +35,7 @@
   | `updated_at`       | string    | not null                  |
   + `user_id` references `user`
 
-## shelf_membership
+## `shelf_membership`
   | Column Name      | Data Type | Details                   |
   | ----------------:|:---------:| -------------------------:|
   | `id`               | integer   | not null, primary key     |
@@ -47,7 +47,7 @@
   + `book_id` references `book`
   + unique index of [`shelf_id`, `book_id`]
 
-## Review
+## `Review`
   | Column Name      | Data Type | Details                   |
   | ----------------:|:---------:| -------------------------:|
   | `id`               | integer   | not null, primary key     |
