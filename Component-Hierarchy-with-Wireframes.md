@@ -60,14 +60,13 @@
        + Components: 
          + `BookItem`
            + State: `book`
+         + `User Container`
+           + State: `user`
+           + Contains: My Activity and Friend Reviews
          + `ReviewIndex` & `ReviewIndexItems`
            + State: `book`
          
      + SideBar: Organization for different Containers
-       + `User Container`
-         + State: `user`
-         + Contains: My Activity and Friend Reviews
-
        + `Recommended Books`
          + State: `book`
 
