@@ -57,7 +57,7 @@
      + Footer
 
 #### Bookshelf Wireframe
-!(https://i.imgur.com/84hUCmv.png)
+![alt text](https://i.imgur.com/84hUCmv.png)
 
 
    ### `Books`
@@ -87,10 +87,10 @@
          + Contains: Book quotes, single quiz question; probably break into separate items
 
 #### Book Wireframe
-[alt text](https://i.imgur.com/iLUcLvE.png)
+![alt text](https://i.imgur.com/iLUcLvE.png)
 
 #### Books Index Wireframe 
-[alt text](https://i.imgur.com/6KUXYyt.png)
+![alt text](https://i.imgur.com/6KUXYyt.png)
 ---
 ## Footer 
   + Components:
