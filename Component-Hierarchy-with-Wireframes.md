@@ -57,7 +57,7 @@
      + Footer
 
 #### Bookshelf Wireframe
-[alt text](https://i.imgur.com/84hUCmv.png)
+!(https://i.imgur.com/84hUCmv.png)
 
 
    ### `Books`
