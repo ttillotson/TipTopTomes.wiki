@@ -36,6 +36,9 @@
          + Long flat under nav: 970 x 66px
          + Box size on right sidebar: 300 * 250px
 
+#### Logged In Splash Wireframe
+![alt text](https://i.imgur.com/sVZ4DUL.png)
+
   ### `Profile`/`Bookshelves`
    + Components:
      + `ReviewedBooksIndexContainer` & `ReviewedBooksIndex`
@@ -52,7 +55,11 @@
        + 2 ads with heading and small footer; SponsoredBooks
 
      + Footer
- 
+
+#### Bookshelf Wireframe
+[alt text](https://i.imgur.com/84hUCmv.png)
+
+
    ### `Books`
    + Components: 
      + `BookContainer`
@@ -79,6 +86,11 @@
          + State: `book`
          + Contains: Book quotes, single quiz question; probably break into separate items
 
+#### Book Wireframe
+[alt text](https://i.imgur.com/iLUcLvE.png)
+
+#### Books Index Wireframe 
+[alt text](https://i.imgur.com/6KUXYyt.png)
 ---
 ## Footer 
   + Components:
