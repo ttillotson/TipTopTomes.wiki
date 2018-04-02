@@ -15,10 +15,10 @@
 ## Backend API Routes
 
 ### user
-  | Request   |                Route|    Description |
-  |:----------|--------------------:|---------------:|
-  | `POST`    |         `/api/users`|        Sign Up |
-  | `DELETE`  | `/api/users/:userId`| Delete Account |
+  | Request   |                 Route|    Description |
+  |:----------|---------------------:|---------------:|
+  | `POST`    |          `/api/users`|        Sign Up |
+  | `DELETE`  | `/api/users/:user_id`| Delete Account |
   + The typical show page will be a given users collection where you can then navigate to other shelves
   
 ### books
@@ -28,13 +28,13 @@
   | `GET`   | `/api/books/:id`|  Books Show |
 
 ### bookshelves
-  | Request    |                               Route|                   Description |
-  |:-----------|-----------------------------------:|------------------------------:|
-  | `GET`      |          `/api/bookshelves/:userId`| Bookshelf Combined/"My Books" |
-  | `GET`      |      `/api/bookshelves/:userId/:id`|                Bookshelf Show |
-  | `POST`     |                  `/api/bookshelves`|              Bookshelf Create |
-  | `PATCH`    | `/api/bookshelves/:userId/:id/edit`|              Bookshelf Update |
-  | `DESTROY`  |      `/api/bookshelves/:userId/:id`|             Bookshelf Destroy |
+  | Request    |                                Route|                   Description |
+  |:-----------|------------------------------------:|------------------------------:|
+  | `GET`      |          `/api/bookshelves/:user_id`| Bookshelf Combined/"My Books" |
+  | `GET`      |      `/api/bookshelves/:user_id/:id`|                Bookshelf Show |
+  | `POST`     |                   `/api/bookshelves`|              Bookshelf Create |
+  | `PATCH`    | `/api/bookshelves/:user_id/:id/edit`|              Bookshelf Update |
+  | `DESTROY`  |      `/api/bookshelves/:user_id/:id`|             Bookshelf Destroy |
   + Edit will be done by clicking a remove button at the edge of each BookIndexItem
 
 ### session
