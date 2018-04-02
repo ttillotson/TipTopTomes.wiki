@@ -9,7 +9,7 @@
           id: 4,
           username: realreelname,
           email: reallyreall@fakeemailsRus.com,
-          img_url: '/path/to/user/img',
+          imgUrl: '/path/to/user/img',
           bookshelf: 45
       }
     },
@@ -21,7 +21,7 @@
         description: 'A guy goes on a journey. Things happen.',
         ISBN: 7823607864325786,
         published: May 31, 1900,
-        img_url: '/path/to/img'
+        imgUrl: '/path/to/img'
       }
     },
     reviews:{
@@ -57,7 +57,7 @@
         id: 1,
         username: realfakename,
         email: fakeemail@fakeemailsareus.com,
-        img_url: '/path/to/user/img',
+        imgUrl: '/path/to/user/img',
         bookshelf: 1
       }
     }
