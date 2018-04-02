@@ -15,13 +15,13 @@ TipTopTomes, a GoodReads clone, is a book tracking website that enables users to
   + Adequate Styling
   + Smooth, bug-free navigation
 
-## 4. Bookshelves (2 Days)
+## 4. Bookshelves (2.5 Days)
   + Users can create new shelves
   + New users start with 3 shelves
   + Adequate Styling
   + Smooth, bug-free navigation
 
-## 5. Reviews (2 Days)
+## 5. Reviews (1.5 Days)
   + Tied to both the book and user
   + Links to Reviewer
   + Has a rating
