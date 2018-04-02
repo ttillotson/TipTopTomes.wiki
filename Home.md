@@ -1,5 +1,6 @@
 Welcome to the TipTopTomes wiki!
 
+Check it out [live!](google.com)
 
 ## TipTopTomes Proposal
 
