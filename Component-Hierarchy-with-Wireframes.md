@@ -38,6 +38,11 @@
 
 #### Logged In Splash Wireframe
 ![alt text](https://i.imgur.com/sVZ4DUL.png)
+   + Route: `/home`
+
+#### Logged Out Splash Wireframe
+![Imgur](https://i.imgur.com/XH5muxv.png)
+   + Route: `/`
 
   ### `Profile`/`Bookshelves`
    + Components:
@@ -58,6 +63,7 @@
 
 #### Bookshelf Wireframe
 ![alt text](https://i.imgur.com/84hUCmv.png)
+   + Route: `/bookshelf/:userId`
 
 
    ### `Books`
@@ -88,9 +94,11 @@
 
 #### Book Wireframe
 ![alt text](https://i.imgur.com/iLUcLvE.png)
+   + Route: `/books/:id`
 
 #### Books Index Wireframe 
 ![alt text](https://i.imgur.com/6KUXYyt.png)
+   + Route: `/books`
 ---
 ## Footer 
   + Components:
