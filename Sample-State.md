@@ -5,11 +5,9 @@
   entities: {
     users: {
       5: {
-        {
           id: 4,
           username: realreelname,
           email: reallyreall@fakeemailsRus.com,
-          imgUrl: '/path/to/user/img',
           bookshelf: 45
       }
     },
@@ -57,7 +55,6 @@
         id: 1,
         username: realfakename,
         email: fakeemail@fakeemailsareus.com,
-        imgUrl: '/path/to/user/img',
         bookshelf: 1
       }
     }
