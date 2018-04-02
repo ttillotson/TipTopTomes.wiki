@@ -37,12 +37,12 @@
          + Box size on right sidebar: 300 * 250px
 
 #### Logged In Splash Wireframe
-   + Route: `/home`
+   + Route: `/home` <br>
 ![alt text](https://i.imgur.com/sVZ4DUL.png)
 
 
 #### Logged Out Splash Wireframe
-   + Route: `/`
+   + Route: `/` <br>
 ![Imgur](https://i.imgur.com/XH5muxv.png)
 
 
@@ -64,7 +64,7 @@
      + Footer
 
 #### Bookshelf Wireframe
-   + Route: `/bookshelf/:userId`
+   + Route: `/bookshelf/:userId`  <br>
 ![alt text](https://i.imgur.com/84hUCmv.png)
 
 
@@ -96,12 +96,12 @@
          + Contains: Book quotes, single quiz question; probably break into separate items
 
 #### Book Wireframe
-   + Route: `/books/:id`
+   + Route: `/books/:id` <br>
 ![alt text](https://i.imgur.com/iLUcLvE.png)
 
 
 #### Books Index Wireframe 
-   + Route: `/books`
+   + Route: `/books` <br>
 ![alt text](https://i.imgur.com/6KUXYyt.png)
 
 ---
