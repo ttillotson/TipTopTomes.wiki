@@ -54,6 +54,6 @@
   | `book_id`          | integer     | not null, indexed         |
   | `created_at`       | datetime    | not null                  |
   | `updated_at`       | datetime    | not null                  |
-  + `author` references `user`
+  + `author_id` references `user`
   + `book_id` references `book`
-  + unique index of [`book`, `author`]
+  + unique index of [`book_id`, `author_id`]
