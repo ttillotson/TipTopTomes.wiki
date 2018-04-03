@@ -50,6 +50,7 @@
   | ------------------:|:-----------:| -------------------------:|
   | `id`               | integer     | not null, primary key     |
   | `body`             | text        | not null                  |
+  | `rating`           | integer     | not null                  |
   | `author_id`        | integer     | not null, indexed         |
   | `book_id`          | integer     | not null, indexed         |
   | `created_at`       | datetime    | not null                  |
