@@ -19,6 +19,7 @@
   | `author`           | string      | not null, indexed         |
   | `description`      | text        | not null                  |
   | `ISBN`             | string      | not null, indexed, unique |
+  | `img_url`          | string      | not null                  |
   | `published`        | datetime    | not null                  |
   | `created_at`       | datetime    | not null                  |
   | `updated_at`       | datetime    | not null                  |
