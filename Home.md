@@ -1,6 +1,6 @@
 Welcome to the TipTopTomes wiki!
 
-Check it out [live!](www.google.com)
+Check it out [live!](https://tiptoptomes.herokuapp.com/)
 
 ## TipTopTomes Proposal
 
