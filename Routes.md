@@ -37,6 +37,13 @@
   | `DESTROY`  |      `/api/bookshelves/:user_id/:id`|             Bookshelf Destroy |
   + Edit will be done by clicking a remove button at the edge of each BookIndexItem
 
+### reviews
+  | Request    |                             Route|     Description |
+  |:-----------|---------------------------------:|----------------:|
+  | `POST`     |     `/api/books/:book_id/reviews`|   Review Create |
+  | `PATCH`    | `/api/books/:book_id/reviews/:id`|   Review Update |
+  | `DELETE`   | `/api/books/:book_id/reviews/:id`|  Review Destroy |
+
 ### session
   | Request    |          Route|     Description |
   |:-----------|--------------:|----------------:|
